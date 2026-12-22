@@ -1,0 +1,16 @@
+---
+description: RotaPlan performans ve hız kuralları
+alwaysApply: true
+---
+
+# Performans ve Hız İlkesi
+
+- Ağır hesaplar (mesafe matrisi, geocoding, çözücü sonucu) `st.cache_data` veya benzeri önbellekle saklanır; aynı girdiyle tekrar hesaplanmaz.
+- OR-Tools çözümüne her zaman süre sınırı konur (varsayılan 10-30 sn). Sınır dolunca o ana kadarki en iyi çözüm gösterilir.
+- Dış servis çağrıları toplu yapılır, zaman aşımı ve yeniden deneme sınırı vardır. Servis yavaşsa yedek yönteme (Haversine) geçilir.
+- Nominatim gibi servislerde hız sınırına uyulur (saniyede en fazla 1 istek), sonuçlar önbelleğe alınır.
+- Excel okunurken yalnızca gerekli sütunlar yüklenir; büyük dosyada satır sınırı uygulanır.
+- Uzun işlemler arayüzü dondurmaz; ilerleme göstergesi kullanılır.
+- Harita 100+ noktada akıcı kalmalıdır; gerekirse işaretçiler gruplanır.
+- Gereksiz bağımlılık eklenmez. Döngülerde veri çerçevesi satır satır büyütülmez, vektörel işlem tercih edilir.
+- Optimizasyon yapılmadan önce ölçüm yapılır; süreler not edilir (örnek: 50 durak için toplam süre).

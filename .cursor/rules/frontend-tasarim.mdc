@@ -1,0 +1,17 @@
+---
+description: RotaPlan front-end tasarım kalitesi kuralları
+alwaysApply: true
+---
+
+# Front-End Tasarım Kalitesi İlkesi
+
+- Tutarlı bir renk paleti kullanılır: 1 ana renk, 1 vurgu rengi, nötr griler, başarı/uyarı/hata renkleri. Rastgele renk eklenmez.
+- Rota renkleri birbirinden ayırt edilebilir olmalı; yalnızca renge güvenilmez, araç etiketi veya numarası da gösterilir.
+- Tipografi: en fazla 2 yazı tipi, net başlık hiyerarşisi, okunabilir punto (gövde metni en az 16 px eşdeğeri).
+- Boşluklar ve hizalama düzenlidir; kartlar, tablolar ve grafikler aynı görsel dili taşır.
+- Kontrast erişilebilir olmalıdır (metin için en az WCAG AA, 4.5:1).
+- Düzen masaüstü ve mobilde denenir; yatay kaydırma gerektirmez.
+- Streamlit varsayılan görünümü korunmaz: `.streamlit/config.toml` ile tema, gerekirse küçük bir CSS ile cila yapılır. CSS'e kullanıcı girdisi enjekte edilmez.
+- Simgeler tutarlı bir set içinden seçilir, süs amaçlı fazla emoji kullanılmaz.
+- Grafikler sade olur: eksen etiketi, birim, anlaşılır başlık; gereksiz süs yok.
+- Her ekran değişikliğinden sonra gözle kontrol edilir; ekran görüntüleri README'ye eklenir.

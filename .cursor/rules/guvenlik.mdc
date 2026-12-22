@@ -1,0 +1,16 @@
+---
+description: RotaPlan güvenlik kuralları
+alwaysApply: true
+---
+
+# Güvenlik İlkesi
+
+- Parola, API anahtarı, token gibi gizli bilgiler koda yazılmaz. `.env` kullanılır, `.env` GitHub'a gönderilmez, örneği `.env.example` olur.
+- Kullanıcı yüklemesi her zaman doğrulanır: dosya uzantısı (`.xlsx`, `.csv`), boyut sınırı, satır sayısı sınırı, sütun adı ve veri türü kontrolü.
+- Kullanıcı girdisi HTML/JS olarak basılmaz. Harita açılır pencerelerinde ve tablolarda metin kaçışı uygulanır.
+- Veritabanı sorguları parametreli yazılır, SQL metni birleştirilmez.
+- Dış servislere (geocoding, mesafe) yalnızca gerekli veri gönderilir: koordinat. Müşteri adı, telefon gibi kişisel bilgi gönderilmez. Her isteğe zaman aşımı konur.
+- Kişisel veriler (müşteri adı, adres) kalıcı saklanmaz veya anonimleştirilir (KVKK).
+- Hata mesajlarında dosya yolu, iç yapı veya yığın izi kullanıcıya gösterilmez. Ayrıntı yalnızca günlüğe yazılır.
+- Bağımlılıklar sürüm sabitlenerek tutulur, kullanılmayan paket eklenmez.
+- Gizli bilgi, anahtar veya kimlik bilgisi uydurulmaz; gerekiyorsa kullanıcıya sorulur.

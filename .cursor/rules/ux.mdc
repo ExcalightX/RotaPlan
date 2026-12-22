@@ -1,0 +1,17 @@
+---
+description: RotaPlan kullanıcı deneyimi (UX) kuralları
+alwaysApply: true
+---
+
+# Kullanıcı Deneyimi (UX) İlkesi
+
+- Hedef kullanıcı teknik bilgisi olmayan işletme sahibidir. Arayüz eğitim gerektirmemeli; ana akış "Excel yükle, hesapla, haritada gör" en fazla 3 tıkta tamamlanmalıdır.
+- Tüm metinler sade ve tutarlı Türkçe olur. Teknik terim (CVRPTW, matris vb.) arayüzde kullanılmaz.
+- Hata mesajları ne olduğunu ve nasıl düzeltileceğini söyler, satır/sütun belirtir. Örnek: "5. satırda talep negatif. Lütfen 0 veya daha büyük bir sayı girin."
+- Çözüm bulunamazsa nedeni açıklanır (kapasite yetersiz, zaman penceresi imkânsız) ve ne yapılabileceği önerilir.
+- Boş durum, yükleniyor durumu ve hata durumu için ayrı ekranlar/mesajlar bulunur.
+- Örnek dosya indirme butonu ve kısa kullanım ipucu bulunur.
+- Sonuçlar rakamla ve anlaşılır dille verilir: "Aylık yaklaşık X TL tasarruf".
+- Kurye için rota, telefonda açılan Google Maps bağlantısı olarak sunulur.
+- Kullanıcı verisinin saklanmadığı arayüzde açıkça belirtilir (KVKK notu).
+- Mobil kullanım düşünülür; butonlar parmakla rahat basılır büyüklükte olur.
