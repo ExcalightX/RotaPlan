@@ -1,0 +1,63 @@
+# RotaPlan teması: 1 ana renk, 1 vurgu rengi, nötr griler, durum renkleri.
+# Gövde yazısı 16 px; tek yazı tipi ailesi (Source Sans 3).
+
+[theme]
+base = "light"
+primaryColor = "#0F5C4C"
+backgroundColor = "#F7F6F3"
+secondaryBackgroundColor = "#EEF2F0"
+codeBackgroundColor = "#EEF2F0"
+textColor = "#1A2421"
+linkColor = "#0F5C4C"
+borderColor = "#C9D2CE"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Source Sans 3':https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+headingFont = "'Source Sans 3':https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@600;700&display=swap"
+codeFont = "ui-monospace, monospace"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontSizes = ["32px", "24px", "20px", "18px", "16px", "16px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+linkUnderline = false
+greenColor = "#1B7A4A"
+greenBackgroundColor = "#E5F4EC"
+greenTextColor = "#145C38"
+redColor = "#B42318"
+redBackgroundColor = "#FDECEC"
+redTextColor = "#8A1B13"
+yellowColor = "#B45309"
+yellowBackgroundColor = "#FEF4E6"
+yellowTextColor = "#8A3F07"
+orangeColor = "#C05621"
+orangeBackgroundColor = "#FBEDE4"
+orangeTextColor = "#8F3E16"
+blueColor = "#0F5C4C"
+grayColor = "#5C6B66"
+grayBackgroundColor = "#EEF2F0"
+grayTextColor = "#3D4A46"
+dataframeBorderColor = "#C9D2CE"
+dataframeHeaderBackgroundColor = "#E4EBE8"
+dataframeHeaderTextColor = "#1A2421"
+
+[theme.sidebar]
+backgroundColor = "#EEF2F0"
+secondaryBackgroundColor = "#E4EBE8"
+textColor = "#1A2421"
+borderColor = "#C9D2CE"
+primaryColor = "#0F5C4C"
+linkColor = "#0F5C4C"
+dataframeHeaderBackgroundColor = "#E4EBE8"
+dataframeBorderColor = "#C9D2CE"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 5
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "viewer"
