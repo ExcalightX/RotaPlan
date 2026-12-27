@@ -78,4 +78,4 @@ Yayın sonrası eklenecek.
 
 <!-- Ekran görüntüsü: mobil görünüm -->
 
-![Mobil görünüm](docs/ekran-mobil.png)
+![Mobil görünüm](docs/docsekran-mobil.png)
