@@ -4,6 +4,21 @@
 
 Yerel dağıtım işletmeleri için Excel'den yüklenen siparişleri, araç kapasitesi ve zaman pencerelerine göre optimize edip en kısa rotaları haritada gösteren karar destek sistemi.
 
+## Proje Künyesi
+
+| Alan | Bilgi |
+|---|---|
+| Projenin Adı | RotaPlan |
+| Projenin Konusu ve Amacı | Yerel dağıtım işletmeleri için Excel'den yüklenen siparişleri, araç kapasitesi ve zaman pencerelerine göre optimize edip en kısa rotaları haritada gösteren karar destek sistemi. |
+| Kullanılan Temel Teknolojiler | Python 3.13, Google OR-Tools, pandas, openpyxl, Streamlit, Folium (OpenStreetMap), SQLite, GitHub, Cursor |
+| Canlı Sunucu (Demo) URL | Yayın sonrası eklenecek |
+| GitHub Kaynak Kod Linki | https://github.com/ExcalightX/RotaPlan |
+| Öğrencinin Adı Soyadı | Göktuğ Vefa Uysal |
+| Öğrenci Numarası / Program | 25019921058 |
+| Dersin Adı ve Kodu | Yapay Zeka Ve Bulut Teknolojileri YZP203 |
+| Danışman Öğretim Elemanı | Öğr. Gör. Celal DEMİR |
+| Teslim Tarihi | ... |
+
 ## Teknolojiler
 
 - Python 3.13
