@@ -61,6 +61,12 @@ Hesaplama birkaç saniye sürer. Bir hata olursa ekranda hangi satırda ne sorun
 
 **Araç özetleri:** Her araç için durak sayısı, toplam mesafe, süre ve taşınan yük gösterilir. **"Araç N rotasını telefonda aç"** düğmesi, rotayı kuryenin telefonunda yol tarifi olarak açar.
 
+**Rotayı kuryenin telefonuna gönderme:** RotaPlan telefona bildirim ya da mesaj göndermez. Bunun yerine her araç için bir Google Haritalar bağlantısı üretir. Kuryeye iletmenin yolları:
+
+1. Bağlantıyı kopyalayıp **WhatsApp veya SMS** ile kuryeye gönderin. Kurye telefonunda bağlantıya dokununca Google Haritalar rotayı açar.
+2. Uygulamayı doğrudan kuryenin telefonunda açıp **"Araç N rotasını telefonda aç"** düğmesine basın.
+3. Bilgisayarda bağlantıyı açtığınızda Google Haritalar "Yol tariflerini [telefon adı] cihazına gönderin" seçeneğini gösterebilir. Buradaki telefon, **Google Haritalar'a giriş yaptığınız Google hesabına bağlı cihazdır**. Rotayı başka bir telefona göndermek için o telefonda aynı Google hesabıyla oturum açık olmalı ya da 1. yol kullanılmalıdır. Bu, RotaPlan'ın değil Google hesabınızın ayarıdır.
+
 **Elle plan ile karşılaştırma:** Excel'deki `mevcut_sira` sütununa göre elle yaptığınız plan ile RotaPlan'ın önerdiği plan yan yana verilir: mesafe, süre ve yakıt maliyeti. Aylık tahmini kazanç, günlük yakıt farkının 22 iş günüyle çarpılmasıyla bulunur.
 
 > Süre değerinde dikkat: Yeni planda tüm araçların süreleri toplanır ve zaman pencerelerini beklemek de süreye eklenir. Bu yüzden yeni plan daha kısa mesafeli olsa da toplam süre daha uzun görünebilir.
@@ -80,6 +86,7 @@ Ekranın altında önceki hesaplamaların özeti (tarih, ayarlar, mesafe, tasarr
 | "Çözüm bulunamadı" | Araç sayısını veya kapasiteyi artırın ya da zaman penceresini genişletin |
 | Rotalar beklediğinizden uzun | Koordinatları kontrol edin, doğru olduğundan emin olun |
 | Sayfa açılmıyor | Terminalde `streamlit run app.py` çalışıyor mu ve adres doğru mu kontrol edin |
+| Kuryenin telefonuna rota gelmiyor | Bağlantıyı kopyalayıp WhatsApp ya da SMS ile gönderin, Google hesabı ayarına gerek kalmaz |
 
 ## 8. Gizlilik
 
