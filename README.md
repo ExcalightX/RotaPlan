@@ -22,11 +22,11 @@ Yerel dağıtım işletmeleri için Excel'den yüklenen siparişleri, araç kapa
 ## Teknolojiler
 
 - Python 3.13
-- Google OR-Tools
-- pandas, openpyxl
-- Streamlit
-- Folium, OpenStreetMap
-- SQLite
+- Google OR-Tools 9.15
+- pandas 3.1.2, openpyxl 3.1.5
+- Streamlit 1.68.0
+- Folium 1.0.0, OpenStreetMap
+- SQLite 3
 
 ## Kurulum
 
